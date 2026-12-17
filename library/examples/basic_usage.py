@@ -1,7 +1,3 @@
-"""Using worktime on its own - no GUI, no database.
-
-Run from the library folder:  python examples/basic_usage.py
-"""
 from datetime import datetime, timedelta
 from pathlib import Path
 import sys
