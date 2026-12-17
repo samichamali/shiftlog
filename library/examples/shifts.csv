@@ -1,0 +1,7 @@
+start,end,client,note
+2026-12-01T08:00,2026-12-01T12:00,Client A,Home visit
+2026-12-01T12:30,2026-12-01T16:00,Client B,Report writing
+2026-12-02T09:00,2026-12-02T16:30,Client A,Case conference
+2026-12-03T14:00,2026-12-03T23:00,Client C,Evening support
+2026-12-04T07:00,2026-12-04T11:00,Client C,Morning visit
+2026-12-06T10:00,2026-12-06T13:00,Client A,Emergency call
